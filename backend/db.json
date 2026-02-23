@@ -1,0 +1,48 @@
+{
+  "ciudades": [
+    {
+      "id": 1,
+      "ciudad": "Bucaramanga"
+    },
+    {
+      "id": 2,
+      "ciudad": "Pereira"
+    },
+    {
+      "id": 3,
+      "ciudad": "Cali"
+    }
+  ],
+  "generos": [
+    {
+      "id": 1,
+      "genero": "M"
+    },
+    {
+      "id": 2,
+      "genero": "F"
+    },
+    {
+      "id": 3,
+      "genero": "Otro"
+    }
+  ],
+  "usuarios": [
+    {
+      "documento": "9888777666",
+      "nombre": "jaider",
+      "genero": "2",
+      "ciudad": "1",
+      "correo": "zzaibor69@gmail.com",
+      "id": 2
+    },
+    {
+      "documento": "1095581627",
+      "nombre": "Andres",
+      "genero": "1",
+      "ciudad": "2",
+      "correo": "xenno2003@gmail.com",
+      "id": 3
+    }
+  ]
+}
